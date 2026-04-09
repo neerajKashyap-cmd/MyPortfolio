@@ -112,7 +112,7 @@ export default function Hero() {
             </motion.button>
             <motion.a
               href={cvPdf}
-              download="Neeraj_Chandra_Gupta_CV.pdf"
+              download="Neeraj_CV.pdf"
               className="btn-outline flex items-center gap-2"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}

@@ -59,7 +59,7 @@ export default function Resume() {
                     <div key={c} className="w-3 h-3 rounded-full" style={{ background: c }} />
                   ))}
                   <div className="flex-1 h-5 rounded-md bg-white/5 ml-2 flex items-center px-3">
-                    <span className="text-xs text-white/20 font-mono">Neeraj_Chandra_Gupta_CV.pdf</span>
+                    <span className="text-xs text-white/20 font-mono">Neeraj_CV.pdf</span>
                   </div>
                 </div>
 
@@ -126,7 +126,7 @@ export default function Resume() {
               <div className="flex flex-wrap gap-4 mt-2">
                 <motion.a
                   href={cvPdf}
-                  download="Neeraj_Chandra_Gupta_CV.pdf"
+                  download="Neeraj_CV.pdf"
                   className="btn-primary flex items-center gap-2"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}

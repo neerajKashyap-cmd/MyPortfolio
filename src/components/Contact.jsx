@@ -7,9 +7,9 @@ import {
 } from 'react-icons/hi'
 import { FaGithub, FaLinkedin } from 'react-icons/fa'
 
-const EMAILJS_SERVICE_ID  = 'YOUR_SERVICE_ID'
-const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID'
-const EMAILJS_PUBLIC_KEY  = 'YOUR_PUBLIC_KEY'
+const EMAILJS_SERVICE_ID  = 'service_g5o0vur'
+const EMAILJS_TEMPLATE_ID = 'template_mu8lvqr'
+const EMAILJS_PUBLIC_KEY  = 'LoJUR0RRGfj_DtHOP'
 
 const socials = [
   { icon: FaGithub,   href: 'https://github.com/neerajKashyap-cmd',                    label: 'GitHub',   color: '#ffffff' },
